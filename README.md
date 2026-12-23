@@ -1,8 +1,30 @@
-# Quantum Computing Journey
+# \# Quantum Computing Journey
 
-I've started to learn about quantum computing and I am trying to document what I am doing, this repo is all about it.
+# 
 
+# I've started learning quantum computing and I'm documenting my notes, simulations, and small experiments here as I go.
 
+# 
 
-\- \*\*01 - Qubit Unit Circle and Gate Animation:\*\* \[Statik Plot](projects/01\_qubit\_unit\_circle/qubit\_plot.py) | \[Animasyon](projects/01\_qubit\_unit\_circle/qubit\_animation.py) | \[Notlar](notes/01\_qubit\_unit\_circle.md)
+# \## Projects
+
+# 
+
+# \- \*\*01 - Qubit Unit Circle \& Gate Animation:\*\* \[Unit Circle Plot](projects/01\_qubit\_unit\_circle/qubit\_plot.py) | \[Gate Animation](projects/01\_qubit\_unit\_circle/qubit\_animation.py) | \[Notes](notes/01\_qubit\_unit\_circle.md)
+
+# 
+
+# \### H → Z → H = X Animation
+
+# 
+
+# !\[H-Z-H and X gate animation](projects/01\_qubit\_unit\_circle/qubit\_animation.gif)
+
+# 
+
+# \### Single-Qubit Unit Circle \& Born Rule
+
+# 
+
+# !\[Single-qubit state vectors and Born rule](projects/01\_qubit\_unit\_circle/qubit\_states.png)
 
