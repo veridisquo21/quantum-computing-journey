@@ -12,4 +12,4 @@ I have started learning quantum computing and I am documenting my notes, simulat
 
 ### Single-Qubit Unit Circle & Born Rule
 
-![Single-qubit state vectors and Born rule](projects/01_qubit_unit_circle/qubit_states.png?v=2)
+![Single-qubit state vectors and Born rule](projects/01_qubit_unit_circle/qubit_unit_circle.png)

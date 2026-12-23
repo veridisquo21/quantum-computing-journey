@@ -84,7 +84,7 @@ for i, (title, state) in enumerate(states):
 fig.tight_layout(rect=[0, 0, 1, 0.93])
 
 # Save to the script's directory
-output_path = Path(__file__).resolve().parent / "qubit_states.png"
+output_path = Path(__file__).resolve().parent / "qubit_unit_circle.png"
 fig.savefig(output_path, dpi=150, bbox_inches="tight")
 print(f"\nPlot saved: {output_path}")
 plt.show()
